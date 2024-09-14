@@ -1,4 +1,3 @@
-Le but de l'application est de remplacer les minuteurs que l'on trouve habituellement sur Internet.
 # Lancer un décompte
 Pour lancer un décompte avec *GoTime*, entrez le temps que vous souhaitez démarrer dans les deux `spinbox` (les entrées avec des flèches pour augmenter ou diminuer leur valeur) minutes et secondes puis cliquez sur le bouton "*LANCER*".
 # Mettre en pause
