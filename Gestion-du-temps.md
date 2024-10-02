@@ -1,3 +1,5 @@
+![GoTime en mode clair](https://github.com/pandaroux007/GoTime/blob/main/screenshots/gotime-light-screenshot.png)
+
 # Lancer un décompte
 Pour lancer un décompte avec *GoTime*, entrez le temps que vous souhaitez démarrer dans les deux `spinbox`\* "minutes" et "secondes" puis cliquez sur le bouton "*LANCER*".
 # Mettre en pause
