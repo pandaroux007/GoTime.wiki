@@ -1,1 +1,2 @@
-Il est possible de configurer une sonnerie qui se lancera à la fin du décompte automatiquement.
+# Activer/Désactiver la sonnerie
+Il est possible de configurer une sonnerie qui se lancera à la fin du décompte automatiquement. Pour cela, cliquez sur *Fenêtre → Paramètres → Sonnerie* puis activez l'option "*Sonnerie/Alarme*". Une fois cette coche activée la sonnerie s'activera à chaque fin de décompte.
