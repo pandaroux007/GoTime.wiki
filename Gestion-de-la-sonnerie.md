@@ -1,0 +1,4 @@
+# Activer/Désactiver la sonnerie
+Il est possible de configurer une sonnerie qui se lancera à la fin du décompte automatiquement. Pour cela, cliquez sur *Fenêtre → Paramètres → Sonnerie* puis activez l'option "*Sonnerie/Alarme*". Une fois cette coche activée la sonnerie s'activera à chaque fin de décompte.
+# Essayer la sonnerie
+Il est possible, avant d'activer la sonnerie, de tester si elle vous convient en cliquant sur le bouton "*Essayer la sonnerie*" puis dans la fenêtre qui s'ouvre alors sur le bouton "*Jouer la sonnerie*". Celle-ci peut-être arrêtée en cliquant sur "*Arrêter la sonnerie*" ou en fermant la fenêtre.
