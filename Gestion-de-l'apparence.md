@@ -1,0 +1,2 @@
+# Sélection du thème
+Vous pouvez mettre l'application en thème sombre ou clair. Par défaut celle-ci est en mode "détection automatique du thème de l'OS", donc si votre système d'exploitation est en mode sombre, l'application le sera aussi, et idem pour le thème clair. Pour changer cela et sélectionner le thème que vous souhaitez, vous pouvez vous rendre dans 
