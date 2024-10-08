@@ -1,2 +1,4 @@
 # Sélection du thème
-Vous pouvez mettre l'application en thème sombre ou clair. Par défaut celle-ci est en mode "détection automatique du thème de l'OS", donc si votre système d'exploitation est en mode sombre, l'application le sera aussi, et idem pour le thème clair. Pour changer cela et sélectionner le thème que vous souhaitez, vous pouvez vous rendre dans 
+Vous pouvez mettre l'application en thème sombre ou clair. Par défaut celle-ci est en mode "détection automatique du thème de l'OS", donc si votre système d'exploitation est en mode sombre, l'application le sera aussi, et idem pour le thème clair. Pour changer cela et sélectionner le thème que vous voulez, vous pouvez vous rendre dans *Fenêtre → Paramètres*, dans l'onglet *Thème et Apparence* sélectionnez le thème souhaité.
+# Affichage ou non de l'heure en haut
+Toujours dans les paramètres vous avez la possibilité de sélectionner si vous souhaitez avoir l'heure affichée juste au dessus de l'emplacement du décompte ou non. Par défaut l'heure s'affiche, mais vous pouvez la désactiver en décochant la case "*Afficher l'heure en haut (nécessite de redémarrer)*"
